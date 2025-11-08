@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      .personal-info {
+        background-color: black;
+        height: 500px;
+        width: 100%;
+        color: white;
+        padding-top: 40px;
+      }
+      span {
+        color: yellow;
+      }
+      .child1 {
+        gap: 10px;
+        margin-top: 10px;
+        color: white;
+      }
+      .info {
+        display: flex;
+        justify-content: space-evenly;
+        max-width: 1140px;
+        margin: 30px auto;
+        gap: 90px;
+      }
+
+      .info-left {
+        display: flex;
+        gap: 50px;
+        justify-content: space-evenly;
+        align-items: start;
+      }
+      .child1 p {
+        padding-bottom: 10px;
+      }
+      .child1 button {
+        padding: 10px 40px;
+        margin-top: 20px;
+        border-radius: 20px;
+        border: 1px solid yellow;
+        background-color: black;
+        color: white;
+      }
+      .child1 h2 {
+        padding-bottom: 10px;
+      }
+      .child2 {
+        padding-top: 50px;
+        margin-top: 20px;
+      }
+      .child2 p {
+        padding: 5~px;
+      }
+
+      .info-right {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: start;
+        gap: 60px;
+      }
+
+      .child3 {
+        width: 80px;
+        height: 50px;
+        flex-grow: wrap;
+      }
+
+      .box-1,
+      .box-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+      }
+      .child {
+        border: 2px solid gray;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      h2 {
+        color: yellow;
+        font-size: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="personal-info">
+      <h1>ABOUT <span>ME</span></h1>
+      <div class="info">
+        <div class="info-left">
+          <div class="child1">
+            <h2>PERSONAL INFO</h2>
+            <p>First Name - Steve</p>
+            <p>Age 27 years</p>
+            <p>Freelance : Available</p>
+            <p>Phone : +01258792000</p>
+            <p>Skype : steve_milner</p>
+
+            <button>Download CV</button>
+          </div>
+          <div class="child2">
+            <p>Last Name :Milner</p>
+            <p>Nationality:Tunisian</p>
+            <p>Address:Tunis</p>
+            <p>Email:you@gmail.com</p>
+            <p>Language:French,English</p>
+          </div>
+        </div>
+        <div class="info-right">
+          <div class="box-1">
+            <div class="child">
+              <h2>12+</h2>
+              <p>Years of experience</p>
+            </div>
+            <div class="child">
+              <h2>81+</h2>
+              <p>Happy Customers</p>
+            </div>
+          </div>
+          <div class="box-2">
+            <div class="child">
+              <h2>97+</h2>
+              <p>Completed Projects</p>
+            </div>
+            <div class="child">
+              <h2>53+</h2>
+              <p>Awards Won</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
